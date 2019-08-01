@@ -1,1 +1,1 @@
-Welcome to the Discord Houdini Register wiki!
+Welcome to the Discord Houdini Register wiki! [Check out the setup page on how to set this program up and get it running](../Setup).
