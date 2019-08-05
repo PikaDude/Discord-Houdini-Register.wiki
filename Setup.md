@@ -50,4 +50,8 @@ The link you used earlier should have automatically given the bot a role which a
 Run `npm run init` if you're using the program for the first time. This will generate the required tables in the database for the program to run. Make sure you filled out the config file first!
 
 ## Step 7 - Run the program
-And you're done! Use `npm run main` to run the program from now on! I recommend using a program like forever or pm2 to  automatically restart the program in case a drop in the connection to the MySQL server occurs or in case of an unhandled error. Penguin IDs and their associated Discord User IDs will be stored in the `discord_penguins` table in the database. A bot to integrate Houdini into Discord (e.g. account lookups and more) is currently in the works. You can find that [here](https://github.com/PikaDude/Rookie).
+And you're done! Use `npm run main` to run the program from now on! I recommend using a program like forever or pm2 to  automatically restart the program in case a drop in the connection to the MySQL server occurs or in case of an unhandled error. Penguin IDs and their associated Discord User IDs will be stored in the `discord_penguins` table in the database. Here are a list of accessible pages:
+- `/create` - Create a new penguin.
+- `/forgot` - Reset your password.
+
+A bot to integrate Houdini into Discord (e.g. account lookups and more) is currently in the works. You can find that [here](https://github.com/PikaDude/Rookie).
