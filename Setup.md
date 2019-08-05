@@ -15,8 +15,8 @@ Copy `config.example.json` to `config.json`
 ## Step 3 - Create a Discord application
 Create a Discord application. Head over to the [Discord Developer Portal](https://discordapp.com/developers/applications/), hit "New Application" and give it a name.
 
-## Step 4 - Fill in the config
-Open up `config.json` in your favourite text editor. And fill in the appropriate values.
+## Step 4 - Fill in the required config values
+Open up `config.json` in your favourite text editor. And fill in the appropriate values. **If you do not see a config option listed below, it means it is not required and you should leave it blank at this stage.**
 - `port` This is the port that this program will run on. Make sure the port you choose is not in use by anything. The default value is `80`.
 - `host` This is the hostname that the program will run on. If you're gonna have it run on a subdomain or something, this is the place to specify that. For example, `http://create.example.com`
 - `playHost` This is the hostname that the Houdini play instance runs on. For example, `http://play.example.com`
@@ -42,9 +42,9 @@ For the bot to be able to add users to a Discord Server, it actually needs to be
 The link you used earlier should have automatically given the bot a role which allows it to create Instant Invites. If you did that then you're all good. If you did not, make sure it has permissions to do so. The bot can only add users to the server if it has permissions to actually do so (Create Instant Invite allows users to generate invite links to add other members).
 
 ### Step 5.4 - Fill in the rest of the config
-- `discordJoin.enabled` Set this to true to enable the feature.
-- `discordJoin.serverID` Set this to the ID of the server you want users to be automatically added to. If you don't know how to do this, check out [this guide](https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-).
-- `discordJoin.botToken` Set this to the bots token. This can be found on the applications page under the bot tab. **This is effectively your bots password. Keep this safe!**
+- `extras.autoJoin` Set this to true to enable the feature.
+- `discordClient.botToken` Set this to the bots token. This can be found on the applications page under the bot tab. **This is effectively your bots password. Keep this safe!**
+- `discordClient.serverID` Set this to the ID of the server you want users to be automatically added to. If you don't know how to do this, check out [this guide](https://support.discordapp.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-).
 
 ## Step 6 - Initialize the tables
 Run `npm run init` if you're using the program for the first time. This will generate the required tables in the database for the program to run. Make sure you filled out the config file first!
